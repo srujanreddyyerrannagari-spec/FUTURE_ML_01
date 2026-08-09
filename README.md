@@ -1,51 +1,24 @@
-##Sales Forecasting Using Machine Learning
+# Sales Forecasting Project
 
-#Objective
+## Objective
+The objective of this project is to predict future sales using historical data.
 
-Predict sales using historical Superstore sales data.
-
-#Dataset
-
-Sample Superstore Dataset.
-
-#What I Did
-
-- Cleaned the sales data
-- Converted Order Date
-- Created Year, Month, Day and Weekday features
-- Performed data analysis
-- Trained a Linear Regression model
-- Predicted sales
-- Evaluated the model
-
-#Technologies
-
+## Tools Used
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - Scikit-learn
+- VS Code
 
-#Model
+## Methodology
+1. Loaded the dataset.
+2. Converted the order date into a date format.
+3. Created year, month, day, and weekday columns.
+4. Split the data into training and testing sets.
+5. Trained the Random Forest Regressor model.
+6. Predicted future sales.
+7. Evaluated the model using Mean Absolute Error (MAE).
+8. Visualized the results using Matplotlib.
 
-Linear Regression
-
-#Evaluation
-
-- MAE
-- RMSE
-- R² Score
-
-#Result
-
-The model predicts sales based on historical sales patterns and time-based features.
-
-#Business Use
-
-Sales forecasting helps businesses with inventory planning, resource management and future sales planning.
-
-#Future Improvements
-
-- Try Random Forest
-- Add seasonality and holiday features
-- Build a Streamlit dashboard
+## Outcome
+The model successfully predicted sales trends based on historical data.
